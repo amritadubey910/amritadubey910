@@ -32,5 +32,5 @@ Git workflows, API interaction, version control, and Markdown documentation.
 ## Connect With Me
 
 - **GitHub:** https://github.com/amritadubey910
-- **LinkedIn:** [Add your LinkedIn URL here]
-- **Email:** [Add your college email here]
+- **LinkedIn:** www.linkedin.com/in/amrita-dubey-7033aa437
+- **Email:** amritadubey910@gmail.com
